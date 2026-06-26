@@ -20,12 +20,6 @@ ByteCode Studio is a lightweight utility for generating BCTUIDs and BC‑Tokens 
 3. Review the output in the resizable text area.
 4. Use the “Copy” button to copy the result to your clipboard.
 
-## Building and Running
-
-- Requires **.NET 6.0 or later**.
-- To build from source: open `ByteCodeStudio.sln` in Visual Studio and build in **Release** configuration.
-- For a ready‑to‑run version, download the precompiled executable from the Releases page.
-
 ## Notes
 
 - Cyrillic and other non‑ASCII characters are handled via standard UTF‑8 encoding; each such character is represented by 2–4 bytes.
